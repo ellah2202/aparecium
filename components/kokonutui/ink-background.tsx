@@ -901,7 +901,7 @@ export default function InkBackground({
   return (
     <div
       className={cn(
-        "relative min-h-[560px] w-full touch-pan-y overflow-hidden bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100",
+        "relative min-h-dvh w-full touch-pan-y overflow-hidden bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100",
         className
       )}
       ref={rootRef}
